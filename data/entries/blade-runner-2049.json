@@ -1,0 +1,27 @@
+{
+  "slug": "blade-runner-2049",
+  "title": "Blade Runner 2049",
+  "year": 2017,
+  "director": "Denis Villeneuve",
+  "genres": ["Sci-Fi", "Neo-Noir", "Drama"],
+  "themes": ["identity", "memory", "desire", "loneliness", "collapse"],
+  "logline": "A replicant detective uncovers evidence that destabilizes the boundary between artificial life and personhood.",
+  "synopsis": "Officer K investigates a buried secret that could reorder the political and emotional logic of the Blade Runner world, forcing him to confront whether memory can ground a real self.",
+  "characters": ["K", "Joi", "Deckard", "Luv", "Wallace", "Ana Stelline"],
+  "motifs": ["holograms", "eyes", "ruins", "dust", "industrial monuments"],
+  "related_films": ["Blade Runner", "Her", "Ghost in the Shell"],
+  "sources": [
+    {
+      "title": "Noir personhood analysis",
+      "source_type": "essay",
+      "summary": "Explains how the film connects artificial memory to fragile personhood and emotional legitimacy.",
+      "url": null
+    },
+    {
+      "title": "Visual worldbuilding synopsis",
+      "source_type": "synopsis",
+      "summary": "Summarizes the detective structure, ecological decay, and monumental urban emptiness.",
+      "url": null
+    }
+  ]
+}

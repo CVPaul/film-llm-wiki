@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.venv/
+venv/
+env/
+
+# Streamlit / local config
+.streamlit/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Screenshots assets (keep folder, ignore actual images until curated)
+screenshots/*.png
+screenshots/*.jpg
+screenshots/*.jpeg
+
+# Local runtime artifacts
+*.sqlite3

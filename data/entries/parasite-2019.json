@@ -1,0 +1,27 @@
+{
+  "slug": "parasite-2019",
+  "title": "Parasite",
+  "year": 2019,
+  "director": "Bong Joon-ho",
+  "genres": ["Thriller", "Dark Comedy", "Drama"],
+  "themes": ["class", "shame", "mobility", "labor", "domestic power"],
+  "logline": "A poor family infiltrates a wealthy household, exposing class hierarchy through performance, architecture, and violence.",
+  "synopsis": "Parasite stages class conflict through a series of escalating deceptions inside a carefully designed home, where space itself reveals who belongs above, below, and out of sight.",
+  "characters": ["Kim Ki-taek", "Kim Ki-woo", "Kim Ki-jung", "Chung-sook", "Park Dong-ik", "Yeon-kyo", "Moon-gwang"],
+  "motifs": ["stairs", "semi-basement", "rain", "windows", "concealed rooms"],
+  "related_films": ["Memories of Murder", "Burning", "Shoplifters"],
+  "sources": [
+    {
+      "title": "Architecture and class analysis",
+      "source_type": "essay",
+      "summary": "Shows how vertical movement and domestic architecture make class hierarchy spatially visible.",
+      "url": null
+    },
+    {
+      "title": "Thematic synopsis",
+      "source_type": "synopsis",
+      "summary": "Summarizes the family's infiltration plot and the way tone shifts intensify social critique.",
+      "url": null
+    }
+  ]
+}

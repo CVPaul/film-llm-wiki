@@ -1,0 +1,63 @@
+{
+  "slug": "inception-2010",
+  "title": "Inception",
+  "year": 2010,
+  "director": "Christopher Nolan",
+  "genres": [
+    "Sci-Fi",
+    "Thriller",
+    "Heist"
+  ],
+  "themes": [
+    "memory",
+    "grief",
+    "reality",
+    "guilt",
+    "dreams",
+    "identity",
+    "surveillance"
+  ],
+  "logline": "A skilled extractor enters layered dreams to plant an idea in a target's mind.",
+  "synopsis": "Dom Cobb leads a team into a multi-layer dream mission while wrestling with grief, memory, and the instability of reality.",
+  "characters": [
+    "Dom Cobb",
+    "Ariadne",
+    "Arthur",
+    "Mal",
+    "Saito",
+    "Eames",
+    "Fischer"
+  ],
+  "motifs": [
+    "spinning top",
+    "elevators",
+    "limbo",
+    "architecture",
+    "time dilation"
+  ],
+  "related_films": [
+    "Memento",
+    "Paprika",
+    "Shutter Island"
+  ],
+  "sources": [
+    {
+      "title": "Analytical note on grief and reality in Inception",
+      "source_type": "essay",
+      "summary": "Explains how Cobb's grief distorts the mission and blurs dream logic with emotional memory.",
+      "url": null
+    },
+    {
+      "title": "Production synopsis",
+      "source_type": "synopsis",
+      "summary": "Summarizes the layered heist structure and the role of dream architecture.",
+      "url": null
+    },
+    {
+      "title": "New thematic note",
+      "source_type": "note",
+      "summary": "This update emphasizes memory, identity, and surveillance as linked themes.",
+      "url": null
+    }
+  ]
+}
